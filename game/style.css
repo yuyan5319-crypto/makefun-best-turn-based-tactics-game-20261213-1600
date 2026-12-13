@@ -1,0 +1,28 @@
+/* Emberline page shell: the whole game is one canvas, centred on a dark ash backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100e; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#stage { position: relative; width: 1280px; height: 800px; }
+#board {
+  display: block;
+  width: 1280px;
+  height: 800px;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 0 1px #3a2c22;
+  cursor: pointer;
+}
+#hint {
+  position: absolute;
+  left: 0; right: 0; bottom: -26px;
+  text-align: center;
+  color: #8d7a66;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+}
